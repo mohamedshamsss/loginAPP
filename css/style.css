@@ -1,0 +1,28 @@
+
+body{
+    background-color: midnightblue;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+h1{
+    text-align: center;
+}
+.container{
+    background-color: whitesmoke;
+    padding: 25px;
+    border-radius: 15px;
+    width: 50%;
+}
+.switch{
+    border: solid;
+   border-radius: 15px;
+   background-color: #0d6efd;
+   color: white;
+   cursor: pointer;
+}

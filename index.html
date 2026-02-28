@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <div class="container">
+
+    <div class="text-center" id="LoginForm">
+      <form >
+        <h1>Login</h1>
+         <input type="email" class="form-control p-2 mb-4" placeholder="Email">
+         <input type="password" class="form-control p-2 mb-4" placeholder="password">
+         <button type="button" class="btn btn-primary ps-5 pe-5 ">Login</button>
+         <div class="switch mt-4" onclick="ShowRegister()">  انشاء حساب جديد؟</div>
+      </form>
+    </div>
+    <div  class="text-center " id="RegisterForm" style="display: none;">
+       <form >
+        <h1>Register</h1>
+         <input type="text" class="form-control p-2 mb-4" placeholder="UserName">
+         <input type="email" class="form-control p-2 mb-4" placeholder="Email">
+         <input type="password" class="form-control p-2 mb-4" placeholder="password">
+         <button type="button" class="btn btn-primary ps-5 pe-5">Register</button>
+         <div class="switch mt-4" onclick="ShowLogin()">    عندك حساب ؟ تسجيل الدخول</div>
+      </form>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
